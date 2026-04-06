@@ -1,0 +1,33 @@
+body {
+    background-color: #0b0e11;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    padding: 60px 0;
+    border-bottom: 1px solid #333;
+}
+
+#heroImg {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+}
+
+/* MOVIES */
+.movie-list {
+    display: flex;
+    justify-content: space-around;
+}
+
+.movie-list img {
+    width: 120px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.movie-list img:hover {
+    transform: scale(1.1);
+}
